@@ -1,0 +1,64 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RileyH\\source\\repos\\FileWritingTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{089649D3-9AAE-4598-8ECC-74FA77F74877}|FileWritingTest\\Untitled1\\Untitled1.plcproj|C:\\Users\\RileyH\\source\\repos\\FileWritingTest\\FileWritingTest\\Untitled1\\POUs\\FileOperations.TcPOU||{CFF47BB1-5559-4BDE-A2AF-06B30BC64F6C}",
+      "RelativeMoniker": "D:0:0:{089649D3-9AAE-4598-8ECC-74FA77F74877}|FileWritingTest\\Untitled1\\Untitled1.plcproj|solutionrelative:FileWritingTest\\Untitled1\\POUs\\FileOperations.TcPOU||{CFF47BB1-5559-4BDE-A2AF-06B30BC64F6C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089649D3-9AAE-4598-8ECC-74FA77F74877}|FileWritingTest\\Untitled1\\Untitled1.plcproj|C:\\Users\\RileyH\\source\\repos\\FileWritingTest\\FileWritingTest\\Untitled1\\POUs\\MAIN.TcPOU||{CFF47BB1-5559-4BDE-A2AF-06B30BC64F6C}",
+      "RelativeMoniker": "D:0:0:{089649D3-9AAE-4598-8ECC-74FA77F74877}|FileWritingTest\\Untitled1\\Untitled1.plcproj|solutionrelative:FileWritingTest\\Untitled1\\POUs\\MAIN.TcPOU||{CFF47BB1-5559-4BDE-A2AF-06B30BC64F6C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 373,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d1314bba-079e-4329-be7c-091999a84ee8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileOperations",
+              "DocumentMoniker": "C:\\Users\\RileyH\\source\\repos\\FileWritingTest\\FileWritingTest\\Untitled1\\POUs\\FileOperations.TcPOU",
+              "RelativeDocumentMoniker": "FileWritingTest\\Untitled1\\POUs\\FileOperations.TcPOU",
+              "ToolTip": "FileOperations [FileWritingTest.Untitled1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T15:33:22.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MAIN",
+              "DocumentMoniker": "C:\\Users\\RileyH\\source\\repos\\FileWritingTest\\FileWritingTest\\Untitled1\\POUs\\MAIN.TcPOU",
+              "RelativeDocumentMoniker": "FileWritingTest\\Untitled1\\POUs\\MAIN.TcPOU",
+              "ToolTip": "MAIN [FileWritingTest.Untitled1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T15:18:19.331Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 27,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

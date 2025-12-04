@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{278fc8cc-7a6c-4841-97a0-f86c158a816f}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	
+FileOps : FileOperations;
+
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[FileOps();]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
